@@ -20,21 +20,21 @@ outputs/
 .streamlit/
 
 
-cd /home/syedaiml
-mv new_task_1 new_task_1_backup
+# cd /home/syedaiml
+# mv new_task_1 new_task_1_backup
 
-# Create a new repo
-mkdir new_task_1 && cd new_task_1
-git init
-git remote add origin "https://github.com/habeeb-123/Grapes-knowledge-Asisstant.git"
+# # Create a new repo
+# mkdir new_task_1 && cd new_task_1
+# git init
+# git remote add origin "https://github.com/habeeb-123/Grapes-knowledge-Asisstant.git"
 
-# Copy only necessary working files
-cp -r ../new_task_1_backup/Neo4j_Auto .
-cp -r ../new_task_1_backup/models .
-cp -r ../new_task_1_backup/data .
+# # Copy only necessary working files
+# cp -r ../new_task_1_backup/Neo4j_Auto .
+# cp -r ../new_task_1_backup/models .
+# cp -r ../new_task_1_backup/data .
 
 
-# Commit and push cleanly
-git add .
-git commit -m "Clean re-init"
-git push -f origin main
+# # Commit and push cleanly
+# git add .
+# git commit -m "Clean re-init"
+# git push -f origin main
