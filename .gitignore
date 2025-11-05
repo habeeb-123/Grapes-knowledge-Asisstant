@@ -1,4 +1,40 @@
-models/
-data/
+# Ignore Python environments and caches
 .venv/
 __pycache__/
+*.pyc
+
+# Ignore large local data and model files
+data/
+models/
+outputs/
+*.pkl
+*.index
+*.gpickle
+*.zip
+*.csv
+*.xlsx
+*.json
+
+# VS Code and Streamlit
+.vscode/
+.streamlit/
+
+
+cd /home/syedaiml
+mv new_task_1 new_task_1_backup
+
+# Create a new repo
+mkdir new_task_1 && cd new_task_1
+git init
+git remote add origin "https://github.com/habeeb-123/Grapes-knowledge-Asisstant.git"
+
+# Copy only necessary working files
+cp -r ../new_task_1_backup/Neo4j_Auto .
+cp -r ../new_task_1_backup/models .
+cp -r ../new_task_1_backup/data .
+
+
+# Commit and push cleanly
+git add .
+git commit -m "Clean re-init"
+git push -f origin main
